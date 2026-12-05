@@ -18,7 +18,6 @@
 | Project | What it is | Stack |
 |---|---|---|
 | **[BookChain](https://bookchain.it.com)** | Booking SaaS for service businesses: tiered plans, Paynow / mobile money / card payments, WhatsApp, SMS and email reminders, two-way Google Calendar sync | Next.js · FastAPI · PostgreSQL · Redis · Docker |
-| **[CampusCart](https://campuscart.social)** | Peer-to-peer marketplace for Zambian university students, with university verification, messaging and its own image CDN | Next.js · self-hosted on AWS |
 | **[Katina Basil](https://katinabasil.com)** | Luxury ticket concierge site, client project built from scratch | Next.js · Vercel |
 | **[Chain Reaction Jewelry](https://chainreactionjewelry.site)** | Storefront for my jewelry business with live mobile-money payments | Django · Docker · Caddy |
 
