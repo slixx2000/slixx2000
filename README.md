@@ -21,7 +21,7 @@
 | **[Katina Basil](https://katinabasil.com)** | Luxury ticket concierge site, client project built from scratch | Next.js · Vercel |
 | **[Chain Reaction Jewelry](https://chainreactionjewelry.site)** | Storefront for my jewelry business with live mobile-money payments | Django · Docker · Caddy |
 
-I run all of these on my own infrastructure: AWS Lightsail, Coolify, Docker and Cloudflare.
+BookChain and Chain Reaction run on infrastructure I manage myself: AWS Lightsail, Coolify, Docker and Cloudflare.
 
 ## 🧰 Open source
 
